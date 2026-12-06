@@ -50,7 +50,7 @@ Instead of updating a weight matrix `W` directly, LoRA freezes it and learns a l
 
 ```bash
 git clone https://github.com/Eenapatisumanth/emotion-lora-classifier.git
-cd emotion-lora-classifier/emotion-lora-classifier
+cd emotion-lora-classifier
 
 pip install -r requirements.txt
 
